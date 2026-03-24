@@ -1,1 +1,2 @@
 "Tere, git!" 
+"uus rida" 
